@@ -181,6 +181,20 @@
       "file": "xoutlinks/backups/github.com-c99219f0015fcf77-20261119T123008.163029000Z.html",
       "saved_at": "2026-11-19T12:30:15.98986958Z"
     },
+    "https://github.com/nhooyr/blog/blob/main/2026/12/index.html": {
+      "status": "failed",
+      "pending_file": "xoutlinks/backups/github.com-891248d786380faa-20261201T063433.130028000Z.html",
+      "error": "error:http-404",
+      "error_msg": "HTTP status=404 ",
+      "retry_at": "2026-12-01T06:38:39.492099Z"
+    },
+    "https://github.com/nhooyr/blog/blob/main/2026/12/rebirth.html": {
+      "status": "failed",
+      "pending_file": "xoutlinks/backups/github.com-1ca19190d32bac91-20261201T063433.130020000Z.html",
+      "error": "error:http-404",
+      "error_msg": "HTTP status=404 ",
+      "retry_at": "2026-12-01T06:38:39.492155Z"
+    },
     "https://github.com/nhooyr/blog/blob/main/2026/index.html": {
       "status": "saved",
       "file": "xoutlinks/backups/github.com-f1c59bba7b642147-20261119T123008.980525000Z.html",
