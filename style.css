@@ -56,41 +56,30 @@ dl {
   .space-after > * {
     padding-bottom: 1rem;
   }
-
-  ul {
-    margin: 0;
-    padding: 0;
-    list-style: "- " inside;
-  }
 }
 
-ul.links-grid {
+ul {
   margin: 0;
   padding: 0;
-  list-style: none;
+  list-style: "- " inside;
+}
+
+.links-grid {
   display: grid;
   grid-template-columns: repeat(4, max-content);
-  grid-auto-flow: dense;
-  column-gap: 3ch;
+  gap: 0.5rem 3ch;
+}
 
-  li:nth-child(8n + 1),
-  li:nth-child(8n + 2) {
-    grid-column: 1;
-  }
+.links-grid > div {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: subgrid;
+}
 
-  li:nth-child(8n + 3),
-  li:nth-child(8n + 4) {
-    grid-column: 2;
-  }
-
-  li:nth-child(8n + 5),
-  li:nth-child(8n + 6) {
-    grid-column: 3;
-  }
-
-  li:nth-child(2n + 9) {
-    padding-top: 0.5rem;
-  }
+.links-grid > div > div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
 }
 
 #rot13_form input,
