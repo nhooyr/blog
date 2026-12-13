@@ -1,5 +1,5 @@
 body {
-  line-height: 1.3;
+  line-height: 1.5;
   max-width: 80ch;
 }
 
@@ -52,10 +52,6 @@ dl {
     padding-right: 1ch;
     white-space: nowrap;
   }
-
-  .space-after > * {
-    padding-bottom: 1rem;
-  }
 }
 
 ul {
@@ -76,9 +72,17 @@ ul {
   grid-template-columns: subgrid;
 }
 
-.links-grid > div > div > a {
+.links-grid > div > div a {
   display: block;
   width: fit-content;
+}
+
+.space-after > * {
+  padding-bottom: 0.75rem;
+}
+
+.links-grid + div {
+  margin-top: 0.75rem;
 }
 
 #rot13_form input,
