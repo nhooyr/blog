@@ -10,7 +10,7 @@ nav a + a::before {
 
 h1,
 h2 {
-  margin: 1rem 0;
+  margin: 1rem 0 1rem 0;
 }
 
 h2 > a {
@@ -76,10 +76,9 @@ ul {
   grid-template-columns: subgrid;
 }
 
-.links-grid > div > div {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
+.links-grid > div > div > a {
+  display: block;
+  width: fit-content;
 }
 
 #rot13_form input,
